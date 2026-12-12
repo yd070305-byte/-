@@ -1,0 +1,6 @@
+{
+  "name": "NEON SLIDE",
+  "description": "Playable 3D Y2K retro-futuristic coastal arcade racing game built with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
